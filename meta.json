@@ -1,0 +1,196 @@
+{
+ "id": "w346",
+ "repo": "soejimataneomishokan-okitakatoate",
+ "repository": "https://github.com/boku-kai/soejimataneomishokan-okitakatoate",
+ "title": "副島種臣書簡 大木喬任宛",
+ "writer": "副島種臣",
+ "script": "行書・草書",
+ "era": "明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/12849249",
+   "title": "〔副島種臣書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12849249",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12849249/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12849249/images/002.jpg",
+     "thumb": "ndl/12849249/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12849249/R0000002",
+     "width": 5365,
+     "height": 3835,
+     "rect": [
+      80,
+      80,
+      5149,
+      3002
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12849250",
+   "title": "〔副島種臣書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12849250",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12849250/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12849250/images/001.jpg",
+     "thumb": "ndl/12849250/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12849250/R0000001",
+     "width": 5354,
+     "height": 3826,
+     "rect": [
+      2106,
+      54,
+      1008,
+      3105
+     ]
+    },
+    {
+     "file": "ndl/12849250/images/002.jpg",
+     "thumb": "ndl/12849250/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12849250/R0000002",
+     "width": 5354,
+     "height": 3826,
+     "rect": [
+      720,
+      150,
+      3330,
+      2900
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12849251",
+   "title": "〔副島種臣書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12849251",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12849251/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12849251/images/001.jpg",
+     "thumb": "ndl/12849251/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/12849251/R0000001",
+     "width": 6717,
+     "height": 5395,
+     "rect": [
+      880,
+      980,
+      5000,
+      3360
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12849252",
+   "title": "〔副島種臣書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12849252",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12849252/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12849252/images/003.jpg",
+     "thumb": "ndl/12849252/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/12849252/R0000003",
+     "width": 6027,
+     "height": 4036,
+     "rect": [
+      400,
+      150,
+      5000,
+      3130
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12849253",
+   "title": "副島種臣書簡　大木喬任宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12849253",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12849253/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12849253/images/002.jpg",
+     "thumb": "ndl/12849253/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12849253/R0000002",
+     "width": 5359,
+     "height": 4569,
+     "rect": [
+      520,
+      120,
+      4100,
+      3700
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/12849255",
+   "title": "〔副島種臣書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/12849255",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/12849255/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/12849255/images/002.jpg",
+     "thumb": "ndl/12849255/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/12849255/R0000002",
+     "width": 8817,
+     "height": 3970,
+     "rect": [
+      0,
+      120,
+      8817,
+      3098
+     ]
+    },
+    {
+     "file": "ndl/12849255/images/003.jpg",
+     "thumb": "ndl/12849255/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/12849255/R0000003",
+     "width": 8817,
+     "height": 3970,
+     "rect": [
+      168,
+      104,
+      8649,
+      3082
+     ]
+    }
+   ]
+  }
+ ]
+}
